@@ -10,7 +10,7 @@ if [ ! -d "$APP_DIR" ]; then
 fi
 
 cd "$APP_DIR"
-npm install lucide-react tailwindcss @tailwindcss/vite
+npm install lucide-react tailwindcss @tailwindcss/vite gsap @gsap/react
 
 echo ">>> [2/4] Konfigurasi Tailwind CSS v4..."
 cat << 'EOF' > vite.config.js
